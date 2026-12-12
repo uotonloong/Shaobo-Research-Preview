@@ -84,6 +84,16 @@ body :is(p,h1,h2,h3,h4,h5,h6,li,a,span,strong,em,b,i,small,figcaption,td,th,dt,d
   }
   #main-menu .menu.nav-menu > li > a { white-space: pre; }
 }
+
+/* Research figure links: suppress indentation-only underlines and blank lines. */
+#qsb-research .qsb-paper-image-link {
+  text-decoration: none !important;
+  white-space: normal !important;
+  white-space-collapse: collapse !important;
+  line-height: 0 !important;
+  text-indent: 0 !important;
+}
+#qsb-research .qsb-paper-image-link img { display: block; }
 </style></head><body class="page-node page-node-type-teacher" style="margin:0;padding:0;background:#edf2f5;"><div class="preview-note">测试预览 · 非中山大学官方网站 / Preview only</div><!-- 乔少博教师主页正文试用稿。上线前先上传两张图片并替换 img 的 src；保存到 Drupal/CKEditor 后检查 script 和 data-qsb-* 属性是否保留，确认六栏导航可切换。 -->
 <div id="header-top" class="top-header" role="presentation"><div class="inner">
   <div class="header-left"><a class="inside-lr" href="https://www.sysu.edu.cn/">中山大学首页</a><a class="inside-lr" href="https://atmos.sysu.edu.cn/">大气学院首页</a></div>
@@ -148,27 +158,7 @@ body :is(p,h1,h2,h3,h4,h5,h6,li,a,span,strong,em,b,i,small,figcaption,td,th,dt,d
     <div style="flex:1 1 220px;padding:17px 19px;border:1px solid #dce5eb;border-radius:8px;background:#fbfdfe;"><strong style="color:#164b67;">极端天气气候事件 / Climate Extremes</strong><p style="margin:7px 0 0;">研究高温、干旱及极端降水的成因、气候变化归因与可预报性。<br><span lang="en" style="color:#526977;font-size:14px;">Mechanisms, climate change attribution, and predictability of heatwaves, droughts, and extreme precipitation.</span></p></div>
     <div style="flex:1 1 220px;padding:17px 19px;border:1px solid #dce5eb;border-radius:8px;background:#fbfdfe;"><strong style="color:#164b67;">季风与气候预测 / Monsoon and Prediction</strong><p style="margin:7px 0 0;">关注亚洲季风变异、气候模式偏差及次季节至季节预测。<br><span lang="en" style="color:#526977;font-size:14px;">Asian monsoon variability, climate model biases, and subseasonal-to-seasonal prediction.</span></p></div>
   </div>
-    <!-- Published figures; use embed_paper_figures.py to convert the two image src attributes to Base64 before deployment. -->
-    <div aria-label="代表性研究图件 / Selected research figures" style="margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px;align-items:start;">
-      <figure style="margin:0;min-width:0;">
-        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11733234/figure/Fig7/" target="_blank" rel="noopener noreferrer" style="display:block;">
-          <img data-paper-figure="tang2025-fig7" src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-55925-8/MediaObjects/41467_2025_55925_Fig7_HTML.png" alt="Tang 等（2025）图7：ENSO 对夏季环球遥相关结构影响的年代际变化机制" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#fff;">
-        </a>
-        <figcaption style="margin-top:10px;color:#526977;font-size:13px;line-height:1.6;text-indent:0!important;text-align:left;" title="Tang et al. (2025), Nature Communications, 16, 646, Fig. 7. 乔少博为共同通讯作者。 © The Author(s) 2025. CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/. 原图未修改。">
-          <strong style="display:block;color:#164b67;font-size:15px;text-indent:0!important;">ENSO 与夏季环球遥相关 / ENSO and the summertime CGT</strong>
-          <a href="https://www.nature.com/articles/s41467-025-55925-8" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:4px;color:#086f9e;text-indent:0!important;" title="Tang et al. (2025), Nature Communications, 16, 646, Fig. 7. 乔少博为共同通讯作者。 © The Author(s) 2025. CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/. 原图未修改。">10.1038/s41467-025-55925-8</a>
-        </figcaption>
-      </figure>
-      <figure style="margin:0;min-width:0;">
-        <a href="https://mdpi-res.com/atmosphere/atmosphere-11-00758/article_deploy/html/images/atmosphere-11-00758-g005.png" target="_blank" rel="noopener noreferrer" style="display:block;">
-          <img data-paper-figure="zou2020-fig5" src="https://mdpi-res.com/atmosphere/atmosphere-11-00758/article_deploy/html/images/atmosphere-11-00758-g005.png" alt="Zou 等（2020）图5：热带印度洋和太平洋海温异常与夏季水汽源汇两种主要模态的联系" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#fff;">
-        </a>
-        <figcaption style="margin-top:10px;color:#526977;font-size:13px;line-height:1.6;text-indent:0!important;text-align:left;" title="Zou et al. (2020), Atmosphere, 11, 758, Fig. 5. 乔少博为通讯作者。 © The Author(s) 2020. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. 原图未修改。">
-          <strong style="display:block;color:#164b67;font-size:15px;text-indent:0!important;">热带海温与水汽源汇 / Tropical SST and moisture sources and sinks</strong>
-          <a href="https://www.mdpi.com/2073-4433/11/7/758" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:4px;color:#086f9e;text-indent:0!important;" title="Zou et al. (2020), Atmosphere, 11, 758, Fig. 5. 乔少博为通讯作者。 © The Author(s) 2020. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. 原图未修改。">10.3390/atmos11070758</a>
-        </figcaption>
-      </figure>
-    </div>
+    <!-- Published figures; use embed_paper_figures.py to convert the two image src attributes to Base64 before deployment. --><div class="qsb-paper-figures" aria-label="代表性研究图件 / Selected research figures" style="margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px;align-items:start;"><figure style="margin:0;min-width:0;"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11733234/figure/Fig7/" target="_blank" rel="noopener noreferrer" class="qsb-paper-image-link" style="display:block;text-decoration:none!important;line-height:0;text-indent:0!important;white-space:normal!important;"><img data-paper-figure="tang2025-fig7" src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-55925-8/MediaObjects/41467_2025_55925_Fig7_HTML.png" alt="Tang 等（2025）图7：ENSO 对夏季环球遥相关结构影响的年代际变化机制" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#fff;"></a><figcaption style="margin-top:10px;color:#526977;font-size:13px;line-height:1.6;text-indent:0!important;text-align:left;" title="Tang et al. (2025), Nature Communications, 16, 646, Fig. 7. 乔少博为共同通讯作者。 © The Author(s) 2025. CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/. 原图未修改。"><strong style="display:block;color:#164b67;font-size:15px;text-indent:0!important;">ENSO 与夏季环球遥相关 / ENSO and the summertime CGT</strong><a href="https://www.nature.com/articles/s41467-025-55925-8" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:4px;color:#086f9e;text-indent:0!important;" title="Tang et al. (2025), Nature Communications, 16, 646, Fig. 7. 乔少博为共同通讯作者。 © The Author(s) 2025. CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/. 原图未修改。">10.1038/s41467-025-55925-8</a></figcaption></figure><figure style="margin:0;min-width:0;"><a href="https://mdpi-res.com/atmosphere/atmosphere-11-00758/article_deploy/html/images/atmosphere-11-00758-g005.png" target="_blank" rel="noopener noreferrer" class="qsb-paper-image-link" style="display:block;text-decoration:none!important;line-height:0;text-indent:0!important;white-space:normal!important;"><img data-paper-figure="zou2020-fig5" src="https://mdpi-res.com/atmosphere/atmosphere-11-00758/article_deploy/html/images/atmosphere-11-00758-g005.png" alt="Zou 等（2020）图5：热带印度洋和太平洋海温异常与夏季水汽源汇两种主要模态的联系" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;background:#fff;"></a><figcaption style="margin-top:10px;color:#526977;font-size:13px;line-height:1.6;text-indent:0!important;text-align:left;" title="Zou et al. (2020), Atmosphere, 11, 758, Fig. 5. 乔少博为通讯作者。 © The Author(s) 2020. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. 原图未修改。"><strong style="display:block;color:#164b67;font-size:15px;text-indent:0!important;">热带海温与水汽源汇 / Tropical SST and moisture sources and sinks</strong><a href="https://www.mdpi.com/2073-4433/11/7/758" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:4px;color:#086f9e;text-indent:0!important;" title="Zou et al. (2020), Atmosphere, 11, 758, Fig. 5. 乔少博为通讯作者。 © The Author(s) 2020. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. 原图未修改。">10.3390/atmos11070758</a></figcaption></figure></div>
   </section>
   
   <section id="qsb-experience" data-qsb-panel style="padding:28px 32px;border-top:1px solid #e4e9ed;">
