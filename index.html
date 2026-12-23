@@ -623,7 +623,50 @@ html[data-site-lang="en"] #main-menu .inner{overflow-x:auto}
 html[data-site-lang="en"] #header-top .header-left{gap:12px}
 @media(max-width:950px){#qsb-homepage .q-nav{padding-right:0}#qsb-homepage .q-lang{position:absolute;right:0;top:20px}#qsb-homepage .q-brand{max-width:calc(100% - 112px)}#qsb-homepage .q-links{margin-left:0;justify-content:flex-start;flex:initial;gap:13px}html[data-site-lang="en"] #qsb-homepage .q-links{gap:10px}}
 @media(max-width:650px){#qsb-homepage .q-card,#qsb-homepage .q-card:first-child,#qsb-homepage .q-card:last-child{padding:21px 16px!important}#qsb-homepage .q-links a,#qsb-homepage .q-links a span{font-size:12px}#qsb-homepage .q-academic-links a{font-size:12px;padding:8px 9px}#qsb-homepage .q-brand{font-size:14px}#qsb-homepage .q-hero h2>span{font-size:inherit!important}#qsb-homepage .q-lang button{font-size:11px;padding:7px 8px}#header-top .header-left{gap:8px}}
-#qsb-homepage .q-portrait{max-width:320px;width:100%;justify-self:center;margin:0;align-self:center}#qsb-homepage .q-photo{aspect-ratio:auto!important;border-radius:10px!important;background:#f0f1f2!important;overflow:hidden;box-shadow:0 8px 24px rgba(28,45,53,.08)}#qsb-homepage .q-photo img{width:100%;height:auto!important;object-fit:contain!important;object-position:center!important;display:block}#qsb-homepage .q-photo-caption{position:static;background:#fff!important;color:#616168!important;padding:11px 12px!important;font-size:10px!important;border-top:1px solid #ececef}#qsb-homepage .q-photo-meta{margin-top:12px}@media(max-width:650px){#qsb-homepage .q-portrait{max-width:290px;justify-self:center;margin:0 auto}#qsb-homepage .q-photo{aspect-ratio:auto!important}}</style><script id="qsb-language">
+#qsb-homepage .q-portrait{max-width:320px;width:100%;justify-self:center;margin:0;align-self:center}#qsb-homepage .q-photo{aspect-ratio:auto!important;border-radius:10px!important;background:#f0f1f2!important;overflow:hidden;box-shadow:0 8px 24px rgba(28,45,53,.08)}#qsb-homepage .q-photo img{width:100%;height:auto!important;object-fit:contain!important;object-position:center!important;display:block}#qsb-homepage .q-photo-caption{position:static;background:#fff!important;color:#616168!important;padding:11px 12px!important;font-size:10px!important;border-top:1px solid #ececef}#qsb-homepage .q-photo-meta{margin-top:12px}@media(max-width:650px){#qsb-homepage .q-portrait{max-width:290px;justify-self:center;margin:0 auto}#qsb-homepage .q-photo{aspect-ratio:auto!important}}</style><style id="qsb-english-system-font">
+/* English edition: prefer locally available system fonts; do not redistribute Apple or Helvetica binaries. */
+html[data-site-lang="en"] {
+  --q-english-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro", "SF Pro Display", "SF UI Text", "San Francisco Text", "San Francisco", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --q-english-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro", "SF Pro Text", "SF UI Display", "San Francisco Display", "San Francisco", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+html[data-site-lang="en"] body,
+html[data-site-lang="en"] body .preview-note,
+html[data-site-lang="en"] #header-top a,
+html[data-site-lang="en"] #header-top .site-search,
+html[data-site-lang="en"] #main-menu .menu.nav-menu > li > a,
+html[data-site-lang="en"] .site-title-inner .breadcrumb,
+html[data-site-lang="en"] #footer {font-family:var(--q-english-body)!important}
+html[data-site-lang="en"] #qsb-homepage {
+  --q-font:var(--q-english-body);
+  font-family:var(--q-english-body)!important;
+  font-weight:400;
+  font-synthesis:none;
+}
+html[data-site-lang="en"] #qsb-homepage :is(p,li,a,span,small,em,strong,button,figcaption) {
+  font-family:var(--q-english-body)!important;
+}
+html[data-site-lang="en"] #qsb-homepage .q-hero h1,
+html[data-site-lang="en"] #qsb-homepage .q-hero h1 .q-name-zh,
+html[data-site-lang="en"] #qsb-homepage .q-hero h2,
+html[data-site-lang="en"] #qsb-homepage .q-hero h2 span,
+html[data-site-lang="en"] #qsb-homepage :is(h2,h3,h4,h5,h6),
+html[data-site-lang="en"] #qsb-homepage .q-mark {
+  font-family:var(--q-english-display)!important;
+  font-weight:600!important;
+  letter-spacing:-.023em;
+}
+html[data-site-lang="en"] #qsb-homepage .q-hero h1 .q-name-zh {font-weight:600!important;letter-spacing:-.045em!important}
+html[data-site-lang="en"] #qsb-homepage .q-hero h2 span {letter-spacing:inherit!important}
+html[data-site-lang="en"] #qsb-homepage .q-hero h2 {font-weight:600!important;line-height:1.18}
+html[data-site-lang="en"] #qsb-homepage .q-card h3,
+html[data-site-lang="en"] #qsb-homepage .q-card h3 span,
+html[data-site-lang="en"] #qsb-homepage .q-paper h3 {font-weight:600!important;letter-spacing:-.012em!important}
+html[data-site-lang="en"] #qsb-homepage :is(.q-role,.q-intro,.q-card p,.q-paper p,.q-group-lead p,.q-preview-research p) {font-weight:400;letter-spacing:0}
+html[data-site-lang="en"] #qsb-homepage :is(.q-navbar,.q-brand,.q-links a,.q-button,.q-academic-links a,.q-quiet,.q-lang button) {font-weight:500}
+html[data-site-lang="en"] #qsb-homepage :is(.q-eyebrow,.q-venue,.q-paper-index,.q-card-top,.q-photo-caption) {font-weight:500;letter-spacing:.065em;font-variant-numeric:tabular-nums}
+html[data-site-lang="en"] #qsb-homepage .q-lang [lang="zh-CN"] {font-family:"PingFang SC","Qiao Academic CJK","Microsoft YaHei",sans-serif!important}
+html[data-site-lang="en"] #qsb-homepage .q-enso-icon text {font-family:var(--q-english-body);font-weight:600}
+</style><script id="qsb-language">
 (function(){
  const doc=document.documentElement;
  const keys=['aria-label','alt','title'];
