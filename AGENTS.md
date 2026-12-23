@@ -5,5 +5,7 @@
 - Preserve the top-right manual language switch, selected-language persistence, hash navigation, and Chinese/English coverage for every section, including academy navigation and footer. Update localized accessible labels and alt text as necessary.
 - After any content adjustments, check both languages, all eight navigation destinations, 390px mobile width, and newly introduced glyphs. If needed regenerate the self-contained WOFF2 subsets from the permitted IBM Plex fonts with distinct derivative names; retain `LICENSE-fonts.txt`. Do not embed proprietary fonts.
 - Keep the school blue, neutral gray/white palette and consistent card padding; preserve the complete original portrait ratio and embedded image bytes. Verify public profile links against the actual researcher, not a similar name. Do not add Google Scholar or GitHub links until an individual profile is verified; omit generic search entry points.
-- Publish updates only to this repository; never overwrite the original `Shaobo-Preview` project.
+- Publish updates only to this repository; never overwrite the original `web-preview-v1` project.
 - English edition uses native Apple San Francisco via -apple-system / BlinkMacSystemFont and installed SF Pro; otherwise Helvetica Neue / Helvetica, then Arial. Use native font weights by hierarchy; retain the embedded open-source Chinese font stack. Never distribute proprietary font binaries.
+
+- Both preview source repositories are private. Do not enable public Pages or copy files to public repositories unless the owner expressly requests it. The README root link stays current and must not expose personal names. No password gate is required for these private repositories.
