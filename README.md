@@ -1,13 +1,13 @@
 # Web Preview · V2
 
-## [直接打开本机网页 / Open local preview](http://127.0.0.1:8474/v2/)
+## [打开最新版主页 / Open live website](https://uotonloong.github.io/Shaobo-Research-Preview/)
 
-该运行入口仅在已安装本地预览服务的工控机上有效；不会公开网站或源代码。
+[中文版](https://uotonloong.github.io/Shaobo-Research-Preview/?lang=zh) · [English](https://uotonloong.github.io/Shaobo-Research-Preview/?lang=en) · [课题组 / Group](https://uotonloong.github.io/Shaobo-Research-Preview/#qsb-group)
 
-[GitHub 登录后查看或下载 HTML](./index.html)
+Independent academic homepage design preview; not the official Sun Yat-sen University website.
 
-Private preview only. The latest HTML is maintained at the root of this repository. Sign in to GitHub with an authorized account, select the file, and download it to open locally in a browser.
+- The current HTML is maintained at the root of this repository.
+- [HTML source](./index.html)
+- [Original HTML backup](./index.backup-20261223.html)
 
-- index.html is the current preview for this version.
-- The original HTML and version history are retained.
-- [Original backup](./index.backup-20261223.html)
+Only V2 is publicly hosted. The old V1 repository remains private.

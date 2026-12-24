@@ -8,4 +8,4 @@
 - Publish updates only to this repository; never overwrite the original `web-preview-v1` project.
 - English edition uses native Apple San Francisco via -apple-system / BlinkMacSystemFont and installed SF Pro; otherwise Helvetica Neue / Helvetica, then Arial. Use native font weights by hierarchy; retain the embedded open-source Chinese font stack. Never distribute proprietary font binaries.
 
-- Both preview source repositories are private. Do not enable public Pages or copy files to public repositories unless the owner expressly requests it. The README root link stays current and must not expose personal names. No password gate is required for these private repositories.
+- V2 is publicly hosted at https://uotonloong.github.io/Shaobo-Research-Preview/ with the owner’s authorization; V1 remains private. Keep the permanent V2 Pages link at the top of README. Do not publish V1 or copy its private source elsewhere. Preserve the unofficial academic design preview disclaimer.
