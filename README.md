@@ -8,6 +8,5 @@ Independent academic homepage design preview; not the official Sun Yat-sen Unive
 
 - The current HTML is maintained at the root of this repository.
 - [HTML source](./index.html)
-- [Original HTML backup](./index.backup-20261223.html)
 
 Only V2 is publicly hosted. The old V1 repository remains private.

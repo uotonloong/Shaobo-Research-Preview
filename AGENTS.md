@@ -1,6 +1,6 @@
 # Project editing rules
 
-- This is an unofficial academic homepage preview. Preserve the school masthead and footer images, destination links and original `index.backup-20261223.html`.
+- This is an unofficial academic homepage preview. Preserve the school masthead and footer images, destination links; the superseded HTML remains recoverable in git history.
 - All new or revised site copy must be maintained in Chinese and English together in the same HTML record. Use adjacent `data-copy="zh"` and `data-copy="en"` spans or corresponding paired block elements; maintain the same meaning, names, dates, roles and claims. Keep original publication titles and DOI links exact; label translations of Chinese citation titles.
 - Preserve the top-right manual language switch, selected-language persistence, hash navigation, and Chinese/English coverage for every section, including academy navigation and footer. Update localized accessible labels and alt text as necessary.
 - After any content adjustments, check both languages, all eight navigation destinations, 390px mobile width, and newly introduced glyphs. If needed regenerate the self-contained WOFF2 subsets from the permitted IBM Plex fonts with distinct derivative names; retain `LICENSE-fonts.txt`. Do not embed proprietary fonts.
